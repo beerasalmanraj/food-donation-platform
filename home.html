@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+    <header>
+        <h1>Welcome to the Food Donation Platform</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Our Mission</h2>
+            <p>To connect donors with NGOs to fight hunger and reduce food waste.</p>
+            <div class="cta-buttons">
+                <a href="signin.html" class="btn">Sign In</a>
+                <a href="signup.html" class="btn">Sign Up</a>
+                <button type="button" class="btn quick-donate-home-btn" id="openQuickDonateModal">Quick Donate</button>
+            </div>
+        </section>
+
+        <!-- Quick Donate Modal -->
+        <div class="modal-overlay" id="quickDonateModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Quick Donation</h2>
+                    <button class="close-modal" id="closeQuickDonateModal">&times;</button>
+                </div>
+                <form id="quickDonationHomeForm" class="form-container">
+                    <div class="form-group">
+                        <label for="qdName">Name</label>
+                        <input type="text" id="qdName" name="qdName" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="qdNumber">Number</label>
+                        <input type="tel" id="qdNumber" name="qdNumber" placeholder="Enter your phone number" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="qdAddress">Address</label>
+                        <textarea id="qdAddress" name="qdAddress" placeholder="Enter full address for pickup" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="qdFoodType">Food Type</label>
+                        <select id="qdFoodType" name="qdFoodType" required>
+                            <option value="" disabled selected>Select food type...</option>
+                            <option value="non-perishable">Non-Perishable (Canned, Dry, etc.)</option>
+                            <option value="perishable">Perishable (Fruits, Veggies)</option>
+                            <option value="prepared">Prepared Meals</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="qdQuantity">Quantity</label>
+                        <input type="text" id="qdQuantity" name="qdQuantity" placeholder="e.g., 5 kg, 10 meals" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="qdTime">Time to visit</label>
+                        <input type="datetime-local" id="qdTime" name="qdTime" required>
+                    </div>
+                    <button type="submit" class="btn quick-submit-btn">Submit</button>
+                </form>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>@2026</p>
+        <div id="toastContainer" class="toast-container"></div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

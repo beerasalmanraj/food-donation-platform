@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Food Donation</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="dashboard-header">
+        <a href="home.html" class="logo">Food Connect</a>
+        <nav>
+            <div class="user-info">
+                <div class="user-avatar" id="avatarInitials">A</div>
+                <div class="user-details">
+                    <span id="userNameDisplay">Welcome, Admin!</span>
+                    <button id="editProfileBtn" class="edit-link"><i class="fa-solid fa-pen-to-square"></i> Edit Profile</button>
+                </div>
+            </div>
+            <a href="home.html" class="btn btn-secondary sign-out-btn"><i class="fa-solid fa-right-from-bracket"></i> Sign Out</a>
+
+        </nav>
+    </header>
+
+
+    <main class="dashboard-main">
+        <section class="dashboard-section overview-section">
+            <h2><i class="fa-solid fa-chart-pie"></i> Platform Overview</h2>
+            <div class="overview-grid">
+                <div class="stat-card">
+                    <div class="stat-icon icon-donations"><i class="fa-solid fa-box-open"></i></div>
+                    <h3>Total Donations</h3>
+                    <p class="stat-number">1,247</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon icon-donors"><i class="fa-solid fa-users"></i></div>
+                    <h3>Active Donors</h3>
+                    <p class="stat-number">152</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon icon-ngos"><i class="fa-solid fa-building-ngo"></i></div>
+                    <h3>Registered NGOs</h3>
+                    <p class="stat-number">48</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon icon-meals"><i class="fa-solid fa-utensils"></i></div>
+                    <h3>Meals Delivered</h3>
+                    <p class="stat-number">~4,500</p>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="dashboard-section">
+            <h2><i class="fa-solid fa-clock-rotate-left"></i> Recent Activity</h2>
+            <ul class="activity-list">
+                <li>
+                    <div class="activity-icon bg-blue"><i class="fa-solid fa-user-plus"></i></div>
+                    <div class="activity-content">
+                        <strong>New Donor Joined</strong>
+                        <span>John S. has registered on the platform.</span>
+                        <small class="activity-time">2 hours ago</small>
+                    </div>
+                </li>
+                <li>
+                    <div class="activity-icon bg-green"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                    <div class="activity-content">
+                        <strong>Donation Claimed</strong>
+                        <span>"10kg of rice" claimed by Helping Hands NGO.</span>
+                        <small class="activity-time">5 hours ago</small>
+                    </div>
+                </li>
+                <li>
+                    <div class="activity-icon bg-purple"><i class="fa-solid fa-building"></i></div>
+                    <div class="activity-content">
+                        <strong>New NGO Registration</strong>
+                        <span>Community Kitchen has joined successfully.</span>
+                        <small class="activity-time">1 day ago</small>
+                    </div>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Profile Edit Modal -->
+    <div id="profileModal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2><i class="fa-solid fa-user-pen"></i> Edit Profile</h2>
+                <button class="close-modal" id="closeProfileModal">&times;</button>
+            </div>
+            <form id="profileEditForm" class="profile-form">
+                <div class="form-group">
+                    <label for="profileName">Full Name</label>
+                    <div class="input-with-icon">
+                        <i class="fa-solid fa-user"></i>
+                        <input type="text" id="profileName" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="profileEmail">Email Address</label>
+                    <div class="input-with-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                        <input type="email" id="profileEmail" required>
+                    </div>
+                </div>
+                <!-- Profile Role is Admin automatically in this dashboard -->
+                <button type="submit" class="btn btn-primary"><i class="fa-solid fa-floppy-disk"></i> Save Changes</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notifications Container -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <footer>
+        <p>@2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

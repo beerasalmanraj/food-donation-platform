@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NGO Dashboard - Food Donation</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="dashboard-header">
+        <a href="home.html" class="logo">Food Connect</a>
+        <nav>
+            <div class="user-info">
+                <div class="user-avatar">N</div>
+                <span>Welcome, NGO Partner!</span>
+            </div>
+            <a href="home.html" class="btn btn-secondary" style="padding: 10px 20px;">Sign Out</a>
+        </nav>
+    </header>
+
+    <main class="dashboard-main">
+        <section class="dashboard-section profile-section">
+            <h2>Organization Profile</h2>
+            <div class="profile-card">
+                <div class="profile-info">
+                    <p><strong>Org Name:</strong> Helping Hands NGO</p>
+                    <p><strong>Email:</strong> contact@helpinghands.org</p>
+                    <p><strong>Focus:</strong> Hunger Relief & Food Rescue</p>
+                </div>
+                <div class="profile-stats">
+                    <div class="stat-item">
+                        <h3>Claims Today</h3>
+                        <p>3</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>Total Rescued</h3>
+                        <p>~1.2 Tons</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="dashboard-section notifications-section">
+            <h2>Recent Notifications</h2>
+            <div class="activity-list">
+                <li style="border-left: 5px solid #ff9a44;">
+                    <div class="activity-icon bg-orange" style="background: linear-gradient(135deg, #ff9a44 0%, #ff7e5f 100%);">🔔</div>
+                    <div class="activity-content">
+                        <strong>New Quick Donation!</strong>
+                        <span>A user just offered a quick donation of 5 kg Non-Perishable food nearby.</span>
+                        <div class="activity-time">Just now</div>
+                    </div>
+                </li>
+                <li style="border-left: 5px solid #4facfe;">
+                    <div class="activity-icon bg-blue">📦</div>
+                    <div class="activity-content">
+                        <strong>Pickup Scheduled</strong>
+                        <span>Alex Donor scheduled a pickup for Prepared Meals.</span>
+                        <div class="activity-time">2 hours ago</div>
+                    </div>
+                </li>
+                <li style="border-left: 5px solid #43e97b;">
+                    <div class="activity-icon bg-green">✅</div>
+                    <div class="activity-content">
+                        <strong>Donation Claimed Successfully</strong>
+                        <span>You successfully claimed the Fresh Vegetables donation from Westside Market.</span>
+                        <div class="activity-time">Yesterday</div>
+                    </div>
+                </li>
+            </div>
+        </section>
+
+        <section class="dashboard-section">
+            <h2>Available Donations</h2>
+            <div class="donation-list">
+                <div class="donation-card">
+                    <h3>Non-Perishable Goods</h3>
+                    <p><strong>Quantity:</strong> Approx. 15 kg</p>
+                    <p><strong>Location:</strong> Downtown, Cityville</p>
+                    <p><strong>Posted:</strong> 2 hours ago</p>
+                    <button class="btn claim-btn">Claim Donation</button>
+                </div>
+                <div class="donation-card">
+                    <h3>Prepared Meals</h3>
+                    <p><strong>Quantity:</strong> 25 meals</p>
+                    <p><strong>Location:</strong> Suburbia, Townsville</p>
+                    <p><strong>Posted:</strong> 1 day ago</p>
+                    <button class="btn claim-btn">Claim Donation</button>
+                </div>
+                <div class="donation-card">
+                    <h3>Fresh Vegetables</h3>
+                    <p><strong>Quantity:</strong> 10 kg</p>
+                    <p><strong>Location:</strong> Westside Market</p>
+                    <p><strong>Posted:</strong> 30 mins ago</p>
+                    <button class="btn claim-btn">Claim Donation</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="dashboard-section">
+            <h2>My Active Claims</h2>
+            <div id="activeClaims" class="donation-list">
+                <div class="donation-card" style="border-left: 5px solid #28a745;">
+                    <h3>Bakery Items</h3>
+                    <p><strong>Status:</strong> Pickup Pending</p>
+                    <p><strong>Pickup Time:</strong> Today, 5:00 PM</p>
+                    <p><strong>Address:</strong> 123 Baker St, Uptown</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer>
+        <p>@2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

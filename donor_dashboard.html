@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donor Dashboard - Food Donation</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="dashboard-header">
+        <a href="home.html" class="logo">Food Connect</a>
+        <nav>
+            <div class="user-info">
+                <div class="user-avatar">A</div>
+                <span>Welcome, Alex!</span>
+            </div>
+            <a href="home.html" class="btn btn-secondary" style="padding: 10px 20px;">Sign Out</a>
+        </nav>
+    </header>
+
+    <main class="dashboard-main">
+        <section class="dashboard-section profile-section">
+            <h2>My Profile</h2>
+            <div class="profile-card">
+                <div class="profile-info">
+                    <p><strong>Name:</strong> Alex Donor</p>
+                    <p><strong>Email:</strong> alex.donor@example.com</p>
+                    <p><strong>Role:</strong> Donor</p>
+                </div>
+                <div class="profile-stats">
+                    <div class="stat-item">
+                        <h3>Total Donations</h3>
+                        <p>12</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>Impact</h3>
+                        <p>~50 Meals Provided</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="dashboard-section donate-section">
+            <h2>Schedule a Food Pickup</h2>
+            <form id="donationForm" class="form-container">
+                <div class="form-group">
+                    <label for="foodType">Type of Food</label>
+                    <select id="foodType" name="foodType" required>
+                        <option value="" disabled selected>Select food type...</option>
+                        <option value="non-perishable">Non-Perishable</option>
+                        <option value="perishable">Perishable</option>
+                        <option value="prepared">Prepared Meals</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="quantity">Estimated Quantity (e.g., 5 kg, 10 meals)</label>
+                    <input type="text" id="quantity" name="quantity" placeholder="e.g., 5 kg" required>
+                </div>
+                <div class="form-group">
+                    <label for="pickupAddress">Pickup Address</label>
+                    <textarea id="pickupAddress" name="pickupAddress" placeholder="Enter your full pickup address..." required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="pickupTime">Preferred Pickup Time</label>
+                    <input type="datetime-local" id="pickupTime" name="pickupTime" required>
+                </div>
+                <button type="submit" class="btn">Schedule Pickup</button>
+            </form>
+        </section>
+    </main>
+
+
+    <footer>
+        <p>@2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
